@@ -1,7 +1,7 @@
 Welcome to the Workfront-Text-Mode wiki!
 
 # Adobe Workfront Text Mode Repository
-This repository is intended to store text mode (reports) and formulas (calculated fields) for users of Adobe Workfront.
+This repository is intended to store text mode (reports) and formulas (calculated fields) for users of Adobe Workfront. Add your favorites below!
 <hr>
 
 ## Display an Image in a Report
